@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "899303892311",
+    "firebase_url": "https://vidyarthibus-5a6c7-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "vidyarthibus-5a6c7",
+    "storage_bucket": "vidyarthibus-5a6c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899303892311:android:ab15f3a82a618c7c1dca12",
+        "android_client_info": {
+          "package_name": "com.example.vidyarthibus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlQWm4rz6BBzpyQLJk6suOPNWhpe4GXJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
